@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratik Sah | Student CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            color: #333;
+            line-height: 1.6;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background-color: #173b63;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #d6e5f5;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        h2 {
+            color: #173b63;
+            border-bottom: 2px solid #173b63;
+            padding-bottom: 7px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .info p {
+            margin-bottom: 8px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            background-color: #e3edf8;
+            color: #173b63;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        footer {
+            background-color: #173b63;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            main {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Pratik Sah</h1>
+            <p>Class 9 Student | Aspiring Web Developer</p>
+        </header>
+
+        <main>
+
+            <section>
+                <h2>About Me</h2>
+                <p>
+                    Hello! My name is Pratik Sah. I am a Class 9 student
+                    who is interested in technology and computer programming.
+                    I enjoy learning new things and developing my skills
+                    in web development.
+                </p>
+            </section>
+
+            <section class="info">
+                <h2>Personal Information</h2>
+                <p><strong>Date of Birth:</strong> 2067/05/26</p>
+                <p><strong>Email:</strong> pratiksah104@gmail.com</p>
+                <p><strong>Current Class:</strong> Class 9</p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <h3>Shree Tribhuwan Shanti Secondary School</h3>
+                <p>Currently studying in Class 9.</p>
+            </section>
+
+            <section>
+                <h2>Technical Skills</h2>
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                </div>
+            </section>
+
+            <section>
+                <h2>Hobbies and Interests</h2>
+                <ul>
+                    <li>Learning computer programming</li>
+                    <li>Exploring new technologies</li>
+                    <li>Creating websites</li>
+                    <li>Learning new skills</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>My Goals</h2>
+                <p>
+                    My goal is to improve my programming skills,
+                    become a good web developer, and create useful
+                    websites and applications in the future.
+                </p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2027 Pratik Sah | Student Portfolio</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
