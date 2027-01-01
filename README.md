@@ -28,7 +28,7 @@ and learning how websites are built.
 
 ## 📂 My Projects
 
-- - [My CV Website](https://github.com/parassah066-ux/my-cv-website
+- - [My CV Website] (https://github.com/parassah066-ux/my-cv-website)
 - CSS Practice (Coming Soon)
 - School Timetable (Coming Soon)
 
