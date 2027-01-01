@@ -1,126 +1,50 @@
 
-<!DOCTYPE html>
-<html>
-<head>
+# 👋 Hi, I'm Pratik Sah!
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: white;
-            margin: 30px;
-            padding: 20px;
-        }
+### 🎓 Class 9 Student | Aspiring Web Developer
 
-        .pankaj {
-            background-color: white;
-            width: 75%;
-            margin: auto;
-            padding: 30px;
-            border: 2px solid black;
-        }
+Welcome to my GitHub profile!
 
-        h1 {
-            text-align: center;
-            color: black;
-        }
+I'm a student passionate about technology, coding,
+and learning how websites are built.
 
-        h2 {
-            color: plack;
-            border-bottom: 2px solid darkblue;
-            padding-bottom: 5px;
-        }
+---
 
-        p, li {
-            font-size: 16px;
-            line-height: 1.6;
-        }
+## 🚀 About Me
 
-        ul {
-            padding-left: 25px;
-        }
+- 🎓 Currently studying in Class 9
+- 💻 Learning HTML and CSS
+- 🌱 Exploring web development
+- 🎯 Interested in building creative websites
 
-        .yatharth {
-            line-height: 1.8;
-        }
-    </style>
+## 🛠️ My Technical Skills
 
-</head>
+| Technology | Level |
+|---|---|
+| HTML | Beginner |
+| CSS | Beginner |
+| GitHub | Learning |
+| VS Code | Learning |
 
-<body>
+## 📂 My Projects
 
-<div class="pankaj">
+- [My CV Website](https://github.com/pratik31/my-cv-website)
+- CSS Practice (Coming Soon)
+- School Timetable (Coming Soon)
 
-    <h1>CURRICULUM VITAE</h1>
+## 📚 Currently Learning
 
-    <hr>
+- CSS Flexbox
+- CSS Grid
+- Responsive Web Design
 
-    <h2>PERSONAL INFORMATION</h2>
+## 🎯 My Future Goals
 
-    <div class="yathath">
-        <p><b>Name:</b> Pratik Sah</p>
-        <p><b>Date of Birth:</b> 2067/05/26 B.S.</p>
-        <p><b>Address:</b> Pokhara, Nepal</p>
-        <p><b>Email:</b> pratiksah104@gmail.com</p>
-    </div>
+- Build modern websites.
+- Learn JavaScript.
+- Improve my programming skills.
+- Create useful real-world projects.
 
-    <h2>CAREER OBJECTIVE</h2>
+---
 
-    <p>
-        I am a hardworking, motivated, and enthusiastic student currently
-        studying in Class 9 at Shree Tribhuwan Shanti Secondary School.
-        I am passionate about learning new technologies, exploring
-        computer science, and developing my technical skills. My goal
-        is to gain knowledge, improve my abilities, and become a skilled
-        and responsible individual.
-    </p>
-
-    <h2>EDUCATIONAL QUALIFICATION</h2>
-
-    <ul>
-        <li><b>Current Level:</b> Class 9</li>
-        <li><b>School:</b> Shree Tribhuwan Shanti Secondary School</li>
-        <li><b>Country:</b> Nepal</li>
-    </ul>
-
-    <h2>TECHNICAL SKILLS</h2>
-
-    <ul>
-        <li>Basic knowledge of HTML and CSS</li>
-        <li>Basic computer skills</li>
-        <li>Git and GitHub</li>
-        <li>Website development fundamentals</li>
-        <li>Problem-solving and logical thinking</li>
-    </ul>
-
-    <h2>PROJECTS AND ACTIVITIES</h2>
-
-    <ul>
-        <li>Practising website development using HTML and CSS.</li>
-        <li>Learning to manage coding projects using GitHub.</li>
-        <li>Exploring programming and computer technology.</li>
-    </ul>
-
-    <h2>PERSONAL STRENGTHS</h2>
-
-    <ul>
-        <li>Hardworking and disciplined</li>
-        <li>Quick learner</li>
-        <li>Self-motivated</li>
-        <li>Creative thinker</li>
-        <li>Responsible and punctual</li>
-    </ul>
-
-    <h2>HOBBIES AND INTERESTS</h2>
-
-    <ul>
-        <li>Learning programming</li>
-        <li>Exploring new technologies</li>
-        <li>Website development</li>
-        <li>Reading and gaining knowledge</li>
-        <li>Solving problems</li>
-    </ul>
-
-</div>
-
-</body>
-</html>
+### Thanks for visiting my profile! ⭐
