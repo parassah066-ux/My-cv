@@ -3,7 +3,7 @@ a=float(input("Enter your marks:"))
     print("You passed the examination")
     if(a==100):
       print("You topped the section")
-  else:
+else:
     print("You filed in the examination")
 
     
